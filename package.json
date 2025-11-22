@@ -1,0 +1,17 @@
+{
+  "name": "faisal",
+  "version": "1.0.0",
+  "module": "commonjs",
+  "description": "to learn how web application works",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "tareq & faisal",
+  "license": "MIT",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}
