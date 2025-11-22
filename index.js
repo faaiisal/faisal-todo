@@ -10,13 +10,13 @@ app.use(express.static("public"));
 
 // 3. Routes
 app.get("/", (req, res) => {
-  res.render("index", { title: "Home Page", name: "Tareq" });
+    res.render("index", { title: "Welcome to our ToDo App", name: "Tareq" });
 });
 
 // app.get("/", homePage);
 
 app.get("/about", (req, res) => {
-  res.render("about", { title: "About Us" });
+    res.render("about", { title: "About Us" });
 });
 
 // 4. Start server
